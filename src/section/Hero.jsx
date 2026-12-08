@@ -1,8 +1,10 @@
 import React from "react";
 import Button from "@/components/Button";
-import { ArrowRight, ChevronDown } from "lucide-react";
+import { ArrowRight, ChevronDown, Download } from "lucide-react";
 import * as FaIcons from "react-icons/fa";
 import * as IoIcons from "react-icons/io5";
+import { AnimatedBorderButton } from "@/components/AnimatedBorderButton";
+
 
 const Hero = () => {
   const socialLinks = [
@@ -117,11 +119,16 @@ const Hero = () => {
             </div>
 
             {/* CTA */}
-            <div className="">
+            <div className="flex flex-wrap gap-4 animate-fade-in animation-delay-300">
               <Button className="hover:cursor-pointer">
                 Contact Me
                 <ArrowRight className="w-4 h-4" />
               </Button>
+
+              <AnimatedBorderButton>
+                <Download className="w-5 h-5" />
+                Download CV
+              </AnimatedBorderButton>
             </div>
 
             {/* Social Links */}
