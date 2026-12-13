@@ -35,7 +35,7 @@ export const profileConfig = {
   location: "Jakarta, Indonesia",
   email: "m.erilfario14@gmail.com",
   cvUrl: cvPdf,
-  cvFileName: "Data Engineer - Muhammad Eril Fario.pdf",
+  cvFileName: "CV - Muhammad Eril Fario.pdf",
   availability: "Open to Data Engineering & BI opportunities",
   githubUrl: "https://github.com/eril19",
   linkedinUrl: "https://www.linkedin.com/in/muhammad-eril-fario",
