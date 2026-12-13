@@ -1,0 +1,721 @@
+
+/* MYSTIC MODE */
+/* 🌞 LIGHT MODE: Kalem, Hangat & Bersih (Warm Paper & Muted Teal-Slate) */
+:root {
+  --color-background: #f7f7f5;       /* Putih tulang lembut (tidak menyilaukan) */
+  --color-foreground: #1e242b;       /* Abu-abu arang gelap (lebih lembut dari hitam) */
+
+  --color-card: #ffffff;             /* Putih bersih untuk kartu agar kontras halus */
+  --color-surface: #fdfdfc;
+
+  --color-primary: #2d6a6a;          /* Deep Muted Teal / Sage gelap (sangat kalem) */
+  --color-primary-foreground: #ffffff;
+
+  --color-secondary: #e8eceb;        /* Abu-abu kehijauan sangat muda */
+  --color-secondary-foreground: #2d6a6a;
+
+  --color-muted: #dce1e0;
+  --color-muted-foreground: #5c6670; /* Abu-abu sedang untuk sub-teks */
+
+  --color-border: #e2e6e5;
+
+  --radius: 0.75rem;
+
+  --color-highlight: #d98a3c;        /* Amber hangat yang kalem */
+}
+
+/* 🌙 DARK MODE: Misterius, Berdimensi & Tidak Pekat (Deep Midnight & Ethereal Violet) */
+.dark {
+  --color-background: #12151e;       /* Biru malam sangat gelap (bukan hitam pekat) */
+  --color-foreground: #e6e8f0;       /* Putih lembut kebiruan */
+
+  --color-card: #191d29;             /* Sedikit lebih terang untuk kedalaman kartu */
+  --color-surface: #1f2433;          /* Permukaan elevasi / glassmorphism */
+
+  --color-primary: #818cf8;          /* Soft Indigo / Periwinkle (misterius & modern) */
+  --color-primary-foreground: #0f111a;
+
+  --color-secondary: #23283b;        /* Biru keunguan gelap untuk badge/tombol sekunder */
+  --color-secondary-foreground: #a5b4fc;
+
+  --color-muted: #282e42;
+  --color-muted-foreground: #8f98b2; /* Abu-abu kebiruan untuk teks sekunder */
+
+  --color-border: #2a3045;           /* Garis tepi halus yang menyatu */
+
+  --color-highlight: #38bdf8;        /* Cyan lembut untuk aksen sorotan/glow */
+}
+
+
+/* 🌞 LIGHT MODE: Sand & Olive Slate */
+:root {
+  --color-background: #f5f4f0;       /* Warm Sand / Krem tipis */
+  --color-foreground: #22252a;
+
+  --color-card: #ffffff;
+  --color-surface: #faf9f6;
+
+  --color-primary: #3b6e5c;          /* Muted Forest Green */
+  --color-primary-foreground: #ffffff;
+
+  --color-secondary: #e6eae7;
+  --color-secondary-foreground: #3b6e5c;
+
+  --color-muted: #d8ddd9;
+  --color-muted-foreground: #5e6661;
+
+  --color-border: #e0e3e0;
+  --radius: 0.75rem;
+  --color-highlight: #c88a4b;
+}
+
+/* 🌙 DARK MODE: Deep Obsidian Teal & Aurora Mint */
+.dark {
+  --color-background: #11171a;       /* Dark Slate Teal (tidak hitam pekat) */
+  --color-foreground: #e3eceb;
+
+  --color-card: #172024;
+  --color-surface: #1d282d;
+
+  --color-primary: #34d399;          /* Muted Emerald / Mint bercahaya */
+  --color-primary-foreground: #0c1713;
+
+  --color-secondary: #1e2d30;
+  --color-secondary-foreground: #6ee7b7;
+
+  --color-muted: #243438;
+  --color-muted-foreground: #879e9c;
+
+  --color-border: #26383c;
+  --color-highlight: #818cf8;        /* Sentuhan ungu lembut sebagai kontras misterius */
+}
+
+
+
+/* DEFAULT */
+
+ /* 🌞 LIGHT MODE (default) */
+:root {
+  --color-background: #f0f2f5;
+  --color-foreground: #0f1418;
+
+  --color-card: #ffffff;
+
+  --color-primary: #20b2a6;
+  --color-primary-foreground: #ffffff;
+
+  --color-secondary: #e5e7eb;
+  --color-secondary-foreground: #20b2a6;
+
+  --color-muted: #d1d5db;
+  --color-muted-foreground: #4b5563;
+
+  --color-border: #e5e7eb;
+
+  --radius: 0.75rem;
+
+  --color-highlight: #f5a623;
+  --color-surface: #ffffff;
+}
+
+/* 🌙 DARK MODE */
+.dark {
+  /* Match the deep pitch-black background */
+  --color-background: #000000;
+  --color-foreground: #f5f5f5;
+
+  /* Slightly lighter off-black for cards/surfaces to show depth */
+  --color-card: #0a0a0a;
+  --color-surface: #121212;
+
+  /* Pure neon red for the bright horizons and glowing points */
+  --color-primary: #9d0303;
+  --color-primary-foreground: #ffffff;
+
+  /* Deep muted crimson for secondary elements, borders, and subtle networks */
+  --color-secondary: #2a0004;
+  --color-secondary-foreground: #ff3344;
+
+  /* Dark gray-red tints for background layout lines and muted text */
+  --color-muted: #160d0e;
+  --color-muted-foreground: #8a7375;
+
+  /* The subtle grid line color */
+  --color-border: #3a0a0d;
+
+  /* Blazing hot-spot highlight color (near-white red glow cores) */
+  --color-highlight: #ff6666;
+}
+
+
+
+/* 🌞 LIGHT MODE: Kalem, Hangat & Bersih (Warm Alabaster & Muted Teal) */
+:root {
+  --color-background: #f7f7f5;
+  --color-foreground: #1e242b;
+
+  --color-card: #ffffff;
+  --color-surface: #fdfdfc;
+
+  --color-primary: #2d6a6a;
+  --color-primary-foreground: #ffffff;
+
+  --color-secondary: #e8eceb;
+  --color-secondary-foreground: #2d6a6a;
+
+  --color-muted: #dce1e0;
+  --color-muted-foreground: #5c6670;
+
+  --color-border: #e2e6e5;
+
+  --radius: 0.75rem;
+
+  --color-highlight: #d98a3c;
+}
+
+/* 🌙 DARK MODE: Misterius & Berdimensi (Deep Midnight & Ethereal Violet) */
+.dark {
+  --color-background: #12151e;
+  --color-foreground: #e6e8f0;
+
+  --color-card: #191d29;
+  --color-surface: #1f2433;
+
+  --color-primary: #818cf8;
+  --color-primary-foreground: #0f111a;
+
+  --color-secondary: #23283b;
+  --color-secondary-foreground: #a5b4fc;
+
+  --color-muted: #282e42;
+  --color-muted-foreground: #8f98b2;
+
+  --color-border: #2a3045;
+
+  --color-highlight: #38bdf8;
+}
+
+
+/* NORD */
+/* 🌞 LIGHT MODE: Crisp Limestone & Steel Blue */
+:root {
+  --color-background: #f4f5f7;
+  --color-foreground: #14181f;
+
+  --color-card: #ffffff;
+  --color-surface: #fafbfc;
+
+  --color-primary: #2563eb;          /* Royal Steel Blue */
+  --color-primary-foreground: #ffffff;
+
+  --color-secondary: #e5e9f0;
+  --color-secondary-foreground: #1d4ed8;
+
+  --color-muted: #d8dee9;
+  --color-muted-foreground: #4c566a;
+
+  --color-border: #e2e8f0;
+  --radius: 0.75rem;
+  --color-highlight: #d97706;
+}
+
+/* 🌙 DARK MODE: Charcoal Slate & Warm Amber */
+.dark {
+  --color-background: #14161b;       /* Deep Charcoal (tidak pekat) */
+  --color-foreground: #eceff4;
+
+  --color-card: #1b1e26;
+  --color-surface: #222631;
+
+  --color-primary: #f59e0b;          /* Warm Amber Gold */
+  --color-primary-foreground: #14161b;
+
+  --color-secondary: #282c37;
+  --color-secondary-foreground: #fbbf24;
+
+  --color-muted: #2e3440;
+  --color-muted-foreground: #9aa5b8;
+
+  --color-border: #2c313f;
+  --color-highlight: #38bdf8;
+}
+
+
+/* 🌞 LIGHT MODE: Warm Linen & Deep Terracotta */
+:root {
+  --color-background: #f6f3ee;       /* Kertas linen krem hangat */
+  --color-foreground: #1f1b18;       /* Cokelat arang sangat tua */
+
+  --color-card: #fdfcfa;
+  --color-surface: #faf8f5;
+
+  --color-primary: #b85032;          /* Terracotta / Rust hangat */
+  --color-primary-foreground: #ffffff;
+
+  --color-secondary: #ebe5dc;
+  --color-secondary-foreground: #9c3f24;
+
+  --color-muted: #dfd7cc;
+  --color-muted-foreground: #635950;
+
+  --color-border: #e5dfd5;
+  --radius: 0.75rem;
+  --color-highlight: #2d6a6a;
+}
+
+/* 🌙 DARK MODE: Deep Mocha Obsidian & Soft Coral-Sand */
+.dark {
+  --color-background: #171412;       /* Espresso gelap hangat */
+  --color-foreground: #f2ede7;
+
+  --color-card: #201c19;
+  --color-surface: #292420;
+
+  --color-primary: #e07a5f;          /* Soft Terracotta / Coral hangat */
+  --color-primary-foreground: #171412;
+
+  --color-secondary: #302924;
+  --color-secondary-foreground: #f2a08a;
+
+  --color-muted: #38302a;
+  --color-muted-foreground: #a3978d;
+
+  --color-border: #362f29;
+  --color-highlight: #81b29a;        /* Sage mint sebagai aksen penyeimbang */
+}
+
+
+/* Matcha Theme */
+:root {
+  --color-background: #f5f7f4;
+  --color-foreground: #18221b;
+  --color-card: #ffffff;
+  --color-surface: #fafcf9;
+  --color-primary: #3d6b52;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #e5ece6;
+  --color-secondary-foreground: #2f5440;
+  --color-muted: #d4dfd7;
+  --color-muted-foreground: #526358;
+  --color-border: #dce5de;
+  --color-highlight: #c88a4b;
+}
+.dark {
+  --color-background: #111714;
+  --color-foreground: #e6ede9;
+  --color-card: #17201c;
+  --color-surface: #1e2924;
+  --color-primary: #6ee7b7;
+  --color-primary-foreground: #0d1712;
+  --color-secondary: #202e28;
+  --color-secondary-foreground: #a7f3d0;
+  --color-muted: #26362f;
+  --color-muted-foreground: #8da196;
+  --color-border: #283831;
+  --color-highlight: #fbbf24;
+}
+
+
+
+/* TAUPE */
+:root {
+  --color-background: #f6f4f0;
+  --color-foreground: #22201d;
+  --color-card: #ffffff;
+  --color-surface: #fbfaf8;
+  --color-primary: #7c5e46;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #ebe6df;
+  --color-secondary-foreground: #634935;
+  --color-muted: #ded7ce;
+  --color-muted-foreground: #666057;
+  --color-border: #e5dfd7;
+  --color-highlight: #2d6a6a;
+}
+.dark {
+  --color-background: #161513;
+  --color-foreground: #edeae4;
+  --color-card: #1f1d1b;
+  --color-surface: #272421;
+  --color-primary: #d4a373;
+  --color-primary-foreground: #161513;
+  --color-secondary: #2e2a26;
+  --color-secondary-foreground: #e6ccb2;
+  --color-muted: #36322d;
+  --color-muted-foreground: #9e968b;
+  --color-border: #332f2a;
+  --color-highlight: #5eead4;
+}
+
+
+/* COOL */
+:root {
+  --color-background: #f2f7fa;
+  --color-foreground: #0f1c24;
+  --color-card: #ffffff;
+  --color-surface: #f8fbfd;
+  --color-primary: #0284c7;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #e0eef5;
+  --color-secondary-foreground: #0369a1;
+  --color-muted: #cde0eb;
+  --color-muted-foreground: #476273;
+  --color-border: #d9e8f0;
+  --color-highlight: #6366f1;
+}
+.dark {
+  --color-background: #0d141a;
+  --color-foreground: #e3f0f7;
+  --color-card: #131d26;
+  --color-surface: #192632;
+  --color-primary: #38bdf8;
+  --color-primary-foreground: #091218;
+  --color-secondary: #1b2b38;
+  --color-secondary-foreground: #7dd3fc;
+  --color-muted: #213444;
+  --color-muted-foreground: #849fb0;
+  --color-border: #223545;
+  --color-highlight: #818cf8;
+}
+
+
+/* COBALT BLUE */
+:root {
+  --color-background: #f3f5f8;
+  --color-foreground: #131822;
+  --color-card: #ffffff;
+  --color-surface: #f9fafc;
+  --color-primary: #1e40af;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #e3e8f2;
+  --color-secondary-foreground: #1e3a8a;
+  --color-muted: #d2dae8;
+  --color-muted-foreground: #4b566b;
+  --color-border: #dde3ed;
+  --color-highlight: #0ea5e9;
+}
+.dark {
+  --color-background: #10131a;
+  --color-foreground: #e6ebf5;
+  --color-card: #161b26;
+  --color-surface: #1d2433;
+  --color-primary: #60a5fa;
+  --color-primary-foreground: #0d121c;
+  --color-secondary: #21293b;
+  --color-secondary-foreground: #93c5fd;
+  --color-muted: #283247;
+  --color-muted-foreground: #8c98b0;
+  --color-border: #293347;
+  --color-highlight: #34d399;
+}
+
+/* FROST */
+:root {
+  --color-background: #f4f4fa;
+  --color-foreground: #161626;
+  --color-card: #ffffff;
+  --color-surface: #fafafe;
+  --color-primary: #4f46e5;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #e5e5f5;
+  --color-secondary-foreground: #4338ca;
+  --color-muted: #d5d5eb;
+  --color-muted-foreground: #525270;
+  --color-border: #e0e0f0;
+  --color-highlight: #06b6d4;
+}
+.dark {
+  --color-background: #0f101a;
+  --color-foreground: #eaeaf7;
+  --color-card: #161826;
+  --color-surface: #1e2033;
+  --color-primary: #a5b4fc;
+  --color-primary-foreground: #0f101a;
+  --color-secondary: #23263d;
+  --color-secondary-foreground: #c7d2fe;
+  --color-muted: #2a2e4a;
+  --color-muted-foreground: #9092b2;
+  --color-border: #2c2f4a;
+  --color-highlight: #22d3ee;
+}
+
+/* GOLD RED*/
+:root {
+  --color-background: #f7f5f2;
+  --color-foreground: #141414;
+  --color-card: #ffffff;
+  --color-surface: #fcfbf9;
+  --color-primary: #dc2626;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #f2e8e6;
+  --color-secondary-foreground: #b91c1c;
+  --color-muted: #e5dcd9;
+  --color-muted-foreground: #57534e;
+  --color-border: #e7e2dd;
+  --color-highlight: #d97706;
+}
+.dark {
+  --color-background: #121212;
+  --color-foreground: #f5f5f4;
+  --color-card: #1a1a1a;
+  --color-surface: #242424;
+  --color-primary: #f97316;
+  --color-primary-foreground: #121212;
+  --color-secondary: #2b221e;
+  --color-secondary-foreground: #fb923c;
+  --color-muted: #332c29;
+  --color-muted-foreground: #a8a29e;
+  --color-border: #2e2e2e;
+  --color-highlight: #ef4444;
+}
+
+
+/* ROSE NOIR */
+:root {
+  --color-background: #f6f4f5;
+  --color-foreground: #1c1417;
+  --color-card: #ffffff;
+  --color-surface: #fbf9fa;
+  --color-primary: #be123c;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #f2e4e8;
+  --color-secondary-foreground: #9f1239;
+  --color-muted: #e3d1d6;
+  --color-muted-foreground: #634d54;
+  --color-border: #e8dce0;
+  --color-highlight: #d97706;
+}
+.dark {
+  --color-background: #141012;
+  --color-foreground: #f2eaed;
+  --color-card: #1d171a;
+  --color-surface: #261e22;
+  --color-primary: #fb7185;
+  --color-primary-foreground: #141012;
+  --color-secondary: #302127;
+  --color-secondary-foreground: #fda4af;
+  --color-muted: #3b2830;
+  --color-muted-foreground: #a68d95;
+  --color-border: #38262d;
+  --color-highlight: #fbbf24;
+}
+
+/* ROLEX */
+/* 🌞 LIGHT MODE: Warm Ivory & Rolex Heritage Green */
+:root {
+  --color-background: #f6f4ef;       /* Gading lembut (Ivory) */
+  --color-foreground: #141c18;       /* Hijau arang sangat gelap */
+
+  --color-card: #fcfbf8;
+  --color-surface: #f0ede6;
+
+  --color-primary: #006039;          /* Rolex Signature Green */
+  --color-primary-foreground: #ffffff;
+
+  --color-secondary: #e6e2d8;        /* Champagne Sand */
+  --color-secondary-foreground: #004d2e;
+
+  --color-muted: #d8d3c8;
+  --color-muted-foreground: #545e58;
+
+  --color-border: #e0dbd0;
+  --radius: 0.75rem;
+  --color-highlight: #b5945b;        /* Muted Champagne Gold */
+}
+
+/* 🌙 DARK MODE: Deep Emerald Obsidian & Brushed Gold */
+.dark {
+  --color-background: #0e1411;       /* Hijau malam pekat yang berdimensi */
+  --color-foreground: #efeCE6;       /* Putih gading hangat */
+
+  --color-card: #141d19;
+  --color-surface: #1b2621;
+
+  --color-primary: #c5a059;          /* Champagne Gold menyala di atas hijau gelap */
+  --color-primary-foreground: #0e1411;
+
+  --color-secondary: #1e2b25;
+  --color-secondary-foreground: #dfbe7f;
+
+  --color-muted: #24332c;
+  --color-muted-foreground: #8f9c95;
+
+  --color-border: #25362e;
+  --color-highlight: #10b981;        /* Emerald glow untuk aksen sekunder */
+}
+
+/* BURGUNDY */
+/* 🌞 LIGHT MODE: Cashmere Cream & Royal Burgundy */
+:root {
+  --color-background: #f7f4f2;       /* Krim kasmir lembut */
+  --color-foreground: #1f1618;       /* Cokelat-anggur gelap */
+
+  --color-card: #fdfbfa;
+  --color-surface: #f1ece9;
+
+  --color-primary: #721c2a;          /* Deep Bordeaux Burgundy */
+  --color-primary-foreground: #ffffff;
+
+  --color-secondary: #ebe2e0;
+  --color-secondary-foreground: #5c1420;
+
+  --color-muted: #ddd2cf;
+  --color-muted-foreground: #635457;
+
+  --color-border: #e3d9d6;
+  --radius: 0.75rem;
+  --color-highlight: #a67c52;        /* Antique Bronze */
+}
+
+/* 🌙 DARK MODE: Velvet Noir & Aged Merlot */
+.dark {
+  --color-background: #140f11;       /* Hitam beludru hangat (tidak pekat) */
+  --color-foreground: #f2ecee;
+
+  --color-card: #1c1518;
+  --color-surface: #251c20;
+
+  --color-primary: #c96474;          /* Aged Merlot / Dusty Rose-Burgundy */
+  --color-primary-foreground: #140f11;
+
+  --color-secondary: #2e2126;
+  --color-secondary-foreground: #e394a1;
+
+  --color-muted: #38282f;
+  --color-muted-foreground: #a18d92;
+
+  --color-border: #36262c;
+  --color-highlight: #d4a373;        /* Sentuhan emas perunggu hangat */
+}
+
+/* ROLEX HYBRID BURGUNDY */
+/* 🌞 LIGHT MODE: Parchment & Oxblood Burgundy */
+:root {
+  --color-background: #f5f2eb;
+  --color-foreground: #1a1715;
+
+  --color-card: #fcfaf5;
+  --color-surface: #ede8de;
+
+  --color-primary: #6b1d28;          /* Oxblood Burgundy */
+  --color-primary-foreground: #ffffff;
+
+  --color-secondary: #e5dfd3;
+  --color-secondary-foreground: #0b4f36; /* Sentuhan hijau klasik di badge */
+
+  --color-muted: #d6cfc2;
+  --color-muted-foreground: #5c564f;
+
+  --color-border: #dfd8cb;
+  --radius: 0.75rem;
+  --color-highlight: #0b4f36;
+}
+
+/* 🌙 DARK MODE: Midnight Evergreen & Bordeaux Rose */
+.dark {
+  --color-background: #101513;       /* Deep Pine Obsidian */
+  --color-foreground: #efeae2;
+
+  --color-card: #161d1a;
+  --color-surface: #1e2622;
+
+  --color-primary: #d16b78;          /* Refined Crimson-Burgundy */
+  --color-primary-foreground: #101513;
+
+  --color-secondary: #242123;
+  --color-secondary-foreground: #e89ba5;
+
+  --color-muted: #2c282b;
+  --color-muted-foreground: #969c98;
+
+  --color-border: #28302c;
+  --color-highlight: #c5a059;        /* Gold highlight */
+}
+
+/* 3 color rolex */
+/* 🌞 LIGHT MODE: Warm Ivory (60%) + Rolex Green (30%) + Champagne Gold (10%) */
+:root {
+  --color-background: #f6f4ef;
+  --color-foreground: #141c18;
+
+  --color-card: #fcfbf8;
+  --color-surface: #efece4;
+
+  --color-primary: #006039;          /* Rolex Signature Green */
+  --color-primary-foreground: #ffffff;
+
+  --color-secondary: #e7e2d5;        /* Soft Champagne Tint */
+  --color-secondary-foreground: #004d2e;
+
+  --color-muted: #d8d2c5;
+  --color-muted-foreground: #525d57;
+
+  --color-border: #dfd9cc;
+  --radius: 0.75rem;
+  --color-highlight: #b8924a;        /* Brushed Champagne Gold */
+}
+
+/* 🌙 DARK MODE: Deep Pine Obsidian (60%) + Brushed Gold (30%) + Emerald (10%) */
+.dark {
+  --color-background: #0d1310;
+  --color-foreground: #f0ede6;
+
+  --color-card: #131c18;
+  --color-surface: #19241f;
+
+  --color-primary: #c5a059;          /* Champagne Gold menyala elegan */
+  --color-primary-foreground: #0d1310;
+
+  --color-secondary: #1b2922;
+  --color-secondary-foreground: #dfc082;
+
+  --color-muted: #223029;
+  --color-muted-foreground: #8c9992;
+
+  --color-border: #23332b;
+  --color-highlight: #10b981;        /* Deep Emerald Accent */
+}
+
+/* alabaster burgundy */
+/* 🌞 LIGHT MODE: Silk Alabaster (60%) + Deep Bordeaux (30%) + Warm Bronze (10%) */
+:root {
+  --color-background: #f7f4f3;
+  --color-foreground: #1c1416;
+
+  --color-card: #fdfcfb;
+  --color-surface: #f0ebe9;
+
+  --color-primary: #6d1a29;          /* Deep Bordeaux Burgundy */
+  --color-primary-foreground: #ffffff;
+
+  --color-secondary: #ebe1df;
+  --color-secondary-foreground: #57121f;
+
+  --color-muted: #dcd0cd;
+  --color-muted-foreground: #615255;
+
+  --color-border: #e3d8d5;
+  --radius: 0.75rem;
+  --color-highlight: #a87b56;        /* Muted Rose Bronze */
+}
+
+/* 🌙 DARK MODE: Titanium Plum-Noir (60%) + Rose Burgundy (30%) + Champagne (10%) */
+.dark {
+  --color-background: #130f11;
+  --color-foreground: #f2ecee;
+
+  --color-card: #1b1518;
+  --color-surface: #241c20;
+
+  --color-primary: #c96878;          /* Refined Burgundy-Rose */
+  --color-primary-foreground: #130f11;
+
+  --color-secondary: #2b1f24;
+  --color-secondary-foreground: #e396a3;
+
+  --color-muted: #36272d;
+  --color-muted-foreground: #9e8b90;
+
+  --color-border: #33252a;
+  --color-highlight: #d4a878;        /* Warm Champagne Accent */
+}

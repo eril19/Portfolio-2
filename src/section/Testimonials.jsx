@@ -1,11 +1,5 @@
-import React from 'react'
-
 const Testimonials = () => {
-  return (
-    <section>
-      
-    </section>
-  )
-}
+  return <section aria-hidden="true" className="hidden" />;
+};
 
-export default Testimonials
+export default Testimonials;

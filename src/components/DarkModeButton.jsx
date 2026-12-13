@@ -1,64 +1,23 @@
-// import { Theme } from "@/hooks/Theme";
-
-import { useEffect, useState } from "react";
-import { Moon, Sun, ToggleLeft, ToggleRight } from "lucide-react";
+import { Moon, Sun } from "lucide-react";
+import { useTheme } from "@/hooks/useTheme";
 
 export const DarkModeButton = () => {
-  // Ambil preferensi awal dari localStorage atau default ke light mode
-  const [isDark, setIsDark] = useState(() => {
-    if (typeof window !== "undefined") {
-      return localStorage.getItem("theme") === "dark";
-    }
-    return false;
-  });
-
-  useEffect(() => {
-    const root = window.document.documentElement;
-    if (isDark) {
-      root.classList.add("dark");
-      localStorage.setItem("theme", "dark");
-    } else {
-      root.classList.remove("dark");
-      localStorage.setItem("theme", "light");
-    }
-  }, [isDark]);
+  const { dark, toggleTheme } = useTheme();
 
   return (
     <button
-      onClick={() => setIsDark(!isDark)}
-      // className="p-2 bg-secondary text-secondary-foreground rounded-base font-semibold"
-      style={{ border: "none", background: "none", cursor: "pointer" }}
-      aria-pressed={isDark}
+      onClick={toggleTheme}
+      type="button"
+      aria-label={dark ? "Switch to light mode" : "Switch to dark mode"}
+      aria-pressed={dark}
+      className="p-2.5 rounded-full glass hover:bg-primary/15 text-foreground hover:text-primary transition-all duration-300 cursor-pointer flex items-center justify-center focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+      title={dark ? "Switch to Light Mode" : "Switch to Dark Mode"}
     >
-      {isDark ? (
-        <ToggleRight color="#10b981" size={24} />
+      {dark ? (
+        <Sun className="w-4 h-4 sm:w-5 sm:h-5 text-highlight transition-transform duration-300 hover:rotate-45" />
       ) : (
-        <ToggleLeft color="#6b7280" size={24} />
+        <Moon className="w-4 h-4 sm:w-5 sm:h-5 text-primary transition-transform duration-300 hover:-rotate-12" />
       )}
-      {/* {isDark ? "☀️ Ubah ke Light Mode" : "🌙 Ubah ke Dark Mode"} */}
     </button>
-
-    // SUN & MOON BUTTON
-    // <button
-    //   onClick={() => setIsDark(!isDark)}
-    //   style={{
-    //     border: "none",
-    //     background: "none",
-    //     cursor: "pointer",
-    //     padding: "8px",
-    //     borderRadius: "50%",
-    //     display: "flex",
-    //     alignItems: "center",
-    //     justifyContent: "center",
-    //     transition: "background-color 0.3s",
-    //   }}
-    //   aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}
-    // >
-    //   {isDark ? (
-    //     <Sun color="#f59e0b" size={24} fill="#f59e0b" /> // Yellow filled sun
-    //   ) : (
-    //     <Moon color="#3b82f6" size={24} fill="#3b82f6" /> // Blue filled moon
-    //   )}
-    // </button>
   );
 };

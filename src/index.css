@@ -3,86 +3,86 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
   }
 
-  * {
+  /* Apply theme color transition only while switching modes */
+  .theme-transition *,
+  .theme-transition *::before,
+  .theme-transition *::after {
     transition:
       background-color 0.3s ease,
       color 0.3s ease,
-      border-color 0.3s ease;
+      border-color 0.3s ease !important;
   }
 
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
-    font-family: "Inter", sans-serif;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: color-mix(in srgb, var(--color-primary) 22%, transparent);
+    color: var(--color-foreground);
   }
 
   .font-serif {
-    font-family: "Playfair Display", serif;
+    font-family: "Playfair Display", Georgia, serif;
+  }
+
+  .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
   }
 }
 
-.theme-transition {
-  transition: opacity 0.3s ease;
-}
-
-/* 🌞 LIGHT MODE (default) */
+/* 🌞 LIGHT MODE: Silk Alabaster (60%) + Deep Bordeaux (30%) + Warm Bronze (10%) */
 :root {
-  --color-background: #f0f2f5;
-  --color-foreground: #0f1418;
+  --color-background: #f7f4f3;
+  --color-foreground: #1c1416;
 
-  --color-card: #ffffff;
+  --color-card: #fdfcfb;
+  --color-surface: #f0ebe9;
 
-  --color-primary: #20b2a6;
+  --color-primary: #6d1a29;          /* Deep Bordeaux Burgundy */
   --color-primary-foreground: #ffffff;
 
-  --color-secondary: #e5e7eb;
-  --color-secondary-foreground: #20b2a6;
+  --color-secondary: #ebe1df;
+  --color-secondary-foreground: #57121f;
 
-  --color-muted: #d1d5db;
-  --color-muted-foreground: #4b5563;
+  --color-muted: #dcd0cd;
+  --color-muted-foreground: #615255;
 
-  --color-border: #e5e7eb;
-
+  --color-border: #e3d8d5;
   --radius: 0.75rem;
-
-  --color-highlight: #f5a623;
-  --color-surface: #ffffff;
+  --color-highlight: #a87b56;        /* Muted Rose Bronze */
 }
 
-/* 🌙 DARK MODE */
+/* 🌙 DARK MODE: Titanium Plum-Noir (60%) + Rose Burgundy (30%) + Champagne (10%) */
 .dark {
-  /* Match the deep pitch-black background */
-  --color-background: #000000;
-  --color-foreground: #f5f5f5;
+  --color-background: #130f11;
+  --color-foreground: #f2ecee;
 
-  /* Slightly lighter off-black for cards/surfaces to show depth */
-  --color-card: #0a0a0a;
-  --color-surface: #121212;
+  --color-card: #1b1518;
+  --color-surface: #241c20;
 
-  /* Pure neon red for the bright horizons and glowing points */
-  --color-primary: #9d0303;
-  --color-primary-foreground: #ffffff;
+  --color-primary: #c96878;          /* Refined Burgundy-Rose */
+  --color-primary-foreground: #130f11;
 
-  /* Deep muted crimson for secondary elements, borders, and subtle networks */
-  --color-secondary: #2a0004;
-  --color-secondary-foreground: #ff3344;
+  --color-secondary: #2b1f24;
+  --color-secondary-foreground: #e396a3;
 
-  /* Dark gray-red tints for background layout lines and muted text */
-  --color-muted: #160d0e;
-  --color-muted-foreground: #8a7375;
+  --color-muted: #36272d;
+  --color-muted-foreground: #9e8b90;
 
-  /* The subtle grid line color */
-  --color-border: #3a0a0d;
-
-  /* Blazing hot-spot highlight color (near-white red glow cores) */
-  --color-highlight: #ff6666;
+  --color-border: #33252a;
+  --color-highlight: #d4a878;        /* Warm Champagne Accent */
 }
 
 /* 2. REGISTRASI KE TAILWIND V4 THEME */
 @theme {
-  /* Memetakan variabel ke utility classes standar Tailwind */
   --color-background: var(--color-background);
   --color-foreground: var(--color-foreground);
   --color-card: var(--color-card);
@@ -104,71 +104,38 @@
 /* 3. MENDEFINISIKAN STRATEGI TOGGLE MANUAL DI V4 */
 @custom-variant dark (&:where(.dark, .dark *));
 
-/* @layer utilities {
-
-  .bg-background {
-    background-color: var(--color-background);
-  }
-
-  .bg-card {
-    background-color: var(--color-card);
-  }
-
-  .bg-surface {
-    background-color: var(--color-surface);
-  }
-
-  .text-foreground {
-    color: var(--color-foreground);
-  }
-
-  .text-muted {
-    color: var(--color-muted-foreground);
-  }
-
-  .text-primary {
-    color: var(--color-primary);
-  }
-
-  .border-base {
-    border-color: var(--color-border);
-  }
-
-  .bg-primary {
-    background-color: var(--color-primary);
-  }
-
-  .text-primary-foreground {
-    color: var(--color-primary-foreground);
-  }
-
-  .rounded-base {
-    border-radius: var(--radius);
-  }
-} */
-
 @layer components {
   .glass {
-    background-color: color-mix(in srgb, var(--color-surface) 50%, transparent);
+    background-color: color-mix(in srgb, var(--color-surface) 60%, transparent);
     -webkit-backdrop-filter: blur(16px);
     backdrop-filter: blur(16px);
-    border: 1px solid color-mix(in srgb, var(--color-border) 50%, transparent);
+    border: 1px solid color-mix(in srgb, var(--color-border) 65%, transparent);
   }
+
   .glass-strong {
-    background-color: color-mix(in srgb, var(--color-surface) 80%, transparent);
+    background-color: color-mix(in srgb, var(--color-card) 85%, transparent);
     -webkit-backdrop-filter: blur(24px);
     backdrop-filter: blur(24px);
-    border: 1px solid color-mix(in srgb, var(--color-border) 60%, transparent);
+    border: 1px solid color-mix(in srgb, var(--color-border) 75%, transparent);
   }
 
   .glow-text {
-    text-shadow: 0 0 30px
-      color-mix(in srgb, var(--color-primary) 50%, transparent);
+    text-shadow: 0 0 32px
+      color-mix(in srgb, var(--color-primary) 42%, transparent);
   }
+
   .glow-border {
     box-shadow:
-      0 0 20px color-mix(in srgb, var(--color-primary) 20%, transparent),
+      0 8px 30px color-mix(in srgb, var(--color-primary) 12%, transparent),
       inset 0 0 20px color-mix(in srgb, var(--color-primary) 5%, transparent);
+  }
+
+  .bg-dot-grid {
+    background-image: radial-gradient(
+      color-mix(in srgb, var(--color-foreground) 11%, transparent) 1px,
+      transparent 1px
+    );
+    background-size: 28px 28px;
   }
 }
 
@@ -176,8 +143,8 @@
   @keyframes fade-in {
     from {
       opacity: 0;
-      transform: translateY(20px);
-      filter: blur(10px);
+      transform: translateY(18px);
+      filter: blur(6px);
     }
     to {
       opacity: 1;
@@ -217,19 +184,20 @@
       transform: translateY(0);
     }
     50% {
-      transform: translateY(-10px);
+      transform: translateY(-8px);
     }
   }
 
   .animate-marquee {
-    animation: marquee 30s linear infinite;
+    animation: marquee 32s linear infinite;
   }
 
   .animate-float {
     animation: float 4s ease-in-out infinite;
   }
+
   .animate-fade-in {
-    animation: fade-in 0.4s ease-out both;
+    animation: fade-in 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
   }
 
   .animate-delay-100 {
@@ -251,11 +219,13 @@
   .animate-delay-500 {
     animation-delay: 500ms;
   }
+
   .animate-delay-600 {
-    animation-delay: 500ms;
+    animation-delay: 600ms;
   }
+
   .animate-delay-700 {
-    animation-delay: 500ms;
+    animation-delay: 700ms;
   }
 
   .animate-delay-800 {
@@ -266,7 +236,6 @@
     0% {
       stroke-dashoffset: 400;
     }
-
     100% {
       stroke-dashoffset: -550;
     }
@@ -278,7 +247,8 @@
 
   .animated-border:hover {
     background-color: color-mix(in srgb, var(--color-primary) 15%, transparent);
-    backdrop-filter: blue(16px);
+    -webkit-backdrop-filter: blur(16px);
+    backdrop-filter: blur(16px);
     box-shadow: 0 0 20px
       color-mix(in srgb, var(--color-primary) 20%, transparent);
   }
@@ -287,5 +257,20 @@
     box-shadow:
       0 0 40px color-mix(in srgb, var(--color-primary) 35%, transparent),
       0 0 80px color-mix(in srgb, var(--color-primary) 25%, transparent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-marquee,
+  .animate-float,
+  .animate-fade-in,
+  .animate-pulse,
+  .animate-ping,
+  .animate-bounce {
+    animation: none !important;
   }
 }
