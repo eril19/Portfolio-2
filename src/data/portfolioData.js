@@ -9,9 +9,9 @@ import certPlaceholder from "@/assets/bnsp.png";
 import certPlaceholder2 from "@/assets/ibmSkill.png";
 import certPlaceholder3 from "@/assets/ibmDigital.png";
 // Ganti dua import di bawah ini dengan file gambar ijazah & transkrip yang sudah disensor nomor serinya
-import ijazahPreview from "@/assets/bnsp.png";
-import transkripPreview from "@/assets/bnsp.png";
-import cvPdf from "@/assets/Data Engineer - Muhammad Eril Fario.pdf";
+import ijazahPdf from "@/assets/ijazah-redacted.pdf";
+import transkripPdf from "@/assets/transkrip-redacted.pdf";
+import cvPdf from "@/assets/CV - Muhammad Eril Fario.pdf";
 import {
   Activity,
   BarChart3,
@@ -35,7 +35,7 @@ export const profileConfig = {
   location: "Jakarta, Indonesia",
   email: "m.erilfario14@gmail.com",
   cvUrl: cvPdf,
-  cvFileName: "Data Engineer - Muhammad Eril Fario.pdf",
+  cvFileName: "CV - Muhammad Eril Fario.pdf",
   availability: "Open to Data Engineering & BI opportunities",
   githubUrl: "https://github.com/eril19",
   linkedinUrl: "https://www.linkedin.com/in/muhammad-eril-fario",
@@ -82,8 +82,7 @@ export const aboutStats = [
   { label: "Core Focus", value: "ETL & BI" },
   { label: "Primary Stack", value: "SQL • SSIS • Python" },
 ];
-import ijazahPdf from "@/assets/ijazah-redacted.pdf";
-import transkripPdf from "@/assets/transkrip-redacted.pdf";
+
 
 export const educationData = [
   {
