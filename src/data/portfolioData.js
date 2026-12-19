@@ -83,7 +83,6 @@ export const aboutStats = [
   { label: "Primary Stack", value: "SQL • SSIS • Python" },
 ];
 
-
 export const educationData = [
   {
     degree: "Bachelor of Computer Science (S.Kom)", // Sesuaikan dengan gelar & jurusanmu
@@ -127,12 +126,13 @@ export const certificationsData = [
       "National professional competency certification validating end-to-end data pipeline design, ETL orchestration, data warehouse modeling, and enterprise data governance standards.",
     skills: ["ETL Architecture", "Data Warehousing", "SQL", "Data Governance"],
   },
- {
+  {
     title: "Lifelong Professional Skills",
     issuer: "IBM SkillsBuild",
     date: "Dec 2026",
     credentialId: "74c75350-b094-4a3b-a825-3e0bdf0843f5",
-    credentialUrl: "https://www.credly.com/badges/74c75350-b094-4a3b-a825-3e0bdf0843f5/public_url",
+    credentialUrl:
+      "https://www.credly.com/badges/74c75350-b094-4a3b-a825-3e0bdf0843f5/public_url",
     image: certPlaceholder2, // Sesuaikan dengan nama variabel import gambar sertifikatmu
     description:
       "Validates essential workplace competencies including structured problem-solving, agile collaboration, professional communication, and continuous adaptability in modern enterprise technology environments.",
@@ -148,7 +148,8 @@ export const certificationsData = [
     issuer: "IBM SkillsBuild",
     date: "Nov 2026",
     credentialId: "70597706-347b-4fe3-a36f-649e96e0ae51",
-    credentialUrl: "https://www.credly.com/badges/70597706-347b-4fe3-a36f-649e96e0ae51/public_url",
+    credentialUrl:
+      "https://www.credly.com/badges/70597706-347b-4fe3-a36f-649e96e0ae51/public_url",
     image: certPlaceholder3, // Sesuaikan dengan nama variabel import gambar sertifikatmu
     description:
       "Demonstrates foundational proficiency in digital workflows, information security awareness, data privacy principles, and effective utilization of modern cloud and productivity ecosystems.",
@@ -213,7 +214,13 @@ export const projectsData = [
       { label: "Schedule", value: "3x Daily Automated" },
     ],
     image: ifrs4,
-    tags: ["SQL Server", "Stored Procedure", "Python", "Pandas", "Task Scheduler"],
+    tags: [
+      "SQL Server",
+      "Stored Procedure",
+      "Python",
+      "Pandas",
+      "Task Scheduler",
+    ],
     link: "",
     github: "",
   },
@@ -241,7 +248,13 @@ export const projectsData = [
       { label: "Stakeholders", value: "Finance & Actuarial" },
     ],
     image: ifrs17,
-    tags: ["SQL Server", "Python", "Pandas", "IFRS 17 / PSAK 117", "Task Scheduler"],
+    tags: [
+      "SQL Server",
+      "Python",
+      "Pandas",
+      "IFRS 17 / PSAK 117",
+      "Task Scheduler",
+    ],
     link: "",
     github: "",
   },
