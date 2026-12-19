@@ -9,8 +9,16 @@ import certPlaceholder from "@/assets/bnsp.png";
 import certPlaceholder2 from "@/assets/ibmSkill.png";
 import certPlaceholder3 from "@/assets/ibmDigital.png";
 // Ganti dua import di bawah ini dengan file gambar ijazah & transkrip yang sudah disensor nomor serinya
-import ijazahPdf from "@/assets/ijazah-redacted.pdf";
-import transkripPdf from "@/assets/transkrip-redacted.pdf";
+// Hapus dua baris ini:
+// import ijazahPdf from "@/assets/ijazah-redacted.pdf";
+// import transkripPdf from "@/assets/transkrip-redacted.pdf";
+
+// Karena file berada di folder public/, cukup panggil path URL-nya langsung:
+import ijazahImg from "@/assets/credentials/ijazah_portfolio_web_page_1.jpg";
+import transkripImg1 from "@/assets/credentials/transkrip_portfolio_web_page_1.jpg";
+
+import transkripImg2 from "@/assets/credentials/transkrip_portfolio_web_page_2.jpg";
+
 import cvPdf from "@/assets/CV - Muhammad Eril Fario.pdf";
 import {
   Activity,
@@ -101,14 +109,14 @@ export const educationData = [
       {
         label: "View Diploma (Ijazah)",
         title: "Academic Diploma — View Only",
-        type: "pdf",
-        file: ijazahPdf,
+        type: "image",
+        file: ijazahImg,
       },
       {
         label: "View Transcript",
         title: "Academic Transcript — View Only",
-        type: "pdf",
-        file: transkripPdf,
+        type: "image",
+        files: [transkripImg1, transkripImg2],
       },
     ],
   },

@@ -31,6 +31,10 @@ const Education = () => {
     };
   }, [activeDoc]);
 
+  const docImages = activeDoc
+    ? (activeDoc.files || [activeDoc.file || activeDoc.image]).filter(Boolean)
+    : [];
+
   return (
     <section id="education" className="py-24 sm:py-32 relative overflow-hidden">
       <div className="container mx-auto px-6 relative z-10">
@@ -143,26 +147,38 @@ const Education = () => {
           </div>
 
           {/* Full-Screen Document Area */}
-          <div className="relative flex-1 w-full h-full bg-surface overflow-hidden flex items-center justify-center">
-            {activeDoc.type === "pdf" ? (
+          <div className="relative flex-1 w-full bg-surface overflow-y-auto overflow-x-hidden">
+            {activeDoc.type === "pdf" && activeDoc.file ? (
               <iframe
                 src={`${activeDoc.file}#toolbar=0&navpanes=0&scrollbar=1&view=FitH`}
                 title={activeDoc.title}
                 className="w-full h-full border-0"
               />
             ) : (
-              <div className="w-full h-full overflow-auto flex items-center justify-center p-4">
-                <img
-                  src={activeDoc.file || activeDoc.image}
-                  alt={activeDoc.title}
-                  draggable={false}
-                  className="max-h-full w-auto object-contain rounded-lg pointer-events-none"
-                />
+              <div className="min-h-full w-full flex flex-col items-center gap-6 p-4 sm:p-8">
+                {docImages.map((src, i) => (
+                  <figure
+                    key={`${src}-${i}`}
+                    className="w-full max-w-4xl space-y-2"
+                  >
+                    {docImages.length > 1 && (
+                      <p className="text-xs text-muted-fg text-center">
+                        Page {i + 1} of {docImages.length}
+                      </p>
+                    )}
+                    <img
+                      src={src}
+                      alt={`${activeDoc.title} - Page ${i + 1}`}
+                      draggable={false}
+                      className="w-full h-auto object-contain rounded-lg border border-border-custom pointer-events-none"
+                    />
+                  </figure>
+                ))}
               </div>
             )}
 
             {/* Watermark Overlay Halus di Atas Layar */}
-            <div className="pointer-events-none absolute inset-0 flex items-center justify-center overflow-hidden">
+            <div className="pointer-events-none fixed inset-x-0 top-16 bottom-0 flex items-center justify-center overflow-hidden">
               <span className="text-foreground/10 text-2xl sm:text-4xl font-bold uppercase tracking-widest -rotate-12 whitespace-nowrap">
                 Portfolio Preview Only • Muhammad Eril Fario
               </span>
